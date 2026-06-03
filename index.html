@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goalkeeper Reflex</title>
+  <link rel="icon" type="image/png" href="https://i.imgur.com/494sjEn.png">  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="scoreboard" aria-label="Match stats">
+      <div>
+        <span class="stat-label">Score</span>
+        <strong id="score">0</strong>
+      </div>
+      <div>
+        <span class="stat-label">Streak</span>
+        <strong id="streak">0</strong>
+      </div>
+      <div>
+        <span class="stat-label">Lives</span>
+        <strong id="lives">3</strong>
+      </div>
+      <div>
+        <span class="stat-label">Best</span>
+        <strong id="best">0</strong>
+      </div>
+    </section>
+
+    <section class="pitch" id="pitch" aria-label="Goalkeeper reflex game">
+      <div class="stadium-light light-left"></div>
+      <div class="stadium-light light-right"></div>
+
+      <div class="goal">
+        <button class="save-zone" data-zone="0" aria-label="Save top left"></button>
+        <button class="save-zone" data-zone="1" aria-label="Save top middle"></button>
+        <button class="save-zone" data-zone="2" aria-label="Save top right"></button>
+        <button class="save-zone" data-zone="3" aria-label="Save bottom left"></button>
+        <button class="save-zone" data-zone="4" aria-label="Save bottom middle"></button>
+        <button class="save-zone" data-zone="5" aria-label="Save bottom right"></button>
+      </div>
+
+      <div class="keeper" id="keeper" aria-hidden="true">
+        <div class="keeper-head"></div>
+        <div class="keeper-body"></div>
+        <div class="keeper-arm arm-left"></div>
+        <div class="keeper-arm arm-right"></div>
+        <div class="keeper-leg leg-left"></div>
+        <div class="keeper-leg leg-right"></div>
+      </div>
+
+      <div class="shooter" aria-hidden="true"></div>
+      <div class="ball" id="ball" aria-hidden="true"></div>
+      <div class="message" id="message">
+        <h1>Goalkeeper Reflex</h1>
+        <p>Save the shot by picking the right part of the goal.</p>
+        <button id="startButton" type="button">Start Match</button>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Controls">
+      <button class="zone-key" data-zone="0" type="button">Q</button>
+      <button class="zone-key" data-zone="1" type="button">W</button>
+      <button class="zone-key" data-zone="2" type="button">E</button>
+      <button class="zone-key" data-zone="3" type="button">A</button>
+      <button class="zone-key" data-zone="4" type="button">S</button>
+      <button class="zone-key" data-zone="5" type="button">D</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
